@@ -1,21 +1,32 @@
 {
   "expo": {
-    "name": "sol-flo-mobile",
+    "name": "Sol & Flo",
     "slug": "sol-flo-mobile",
     "version": "1.0.0",
+    "scheme": "solflo",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "assets/**/*",
+      "src/assets/**/*"
+    ],
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "bundleIdentifier": "com.solflo.mobile",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "supportsTablet": true,
+      "usesAppleSignIn": true
+
     },
     "android": {
+      "package": "com.solflo.mobile",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -25,6 +36,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/auth",
+      "@react-native-google-signin/google-signin",
+      "expo-web-browser"
+    ]
   }
 }

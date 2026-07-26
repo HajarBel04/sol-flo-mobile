@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1031843889261",
+    "project_id": "sol-flo",
+    "storage_bucket": "sol-flo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1031843889261:android:5c9c2f7d01452e26ed3f64",
+        "android_client_info": {
+          "package_name": "com.solflo.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDcBe6C9Oseqv7T_ecOkDOaOSWk0oyU8k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
